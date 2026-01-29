@@ -1,0 +1,3 @@
+([('DocxToBeamer',
+   '/Users/xmshrine/Desktop/DocxToSlide/dist/DocxToBeamer',
+   'EXECUTABLE')],)
